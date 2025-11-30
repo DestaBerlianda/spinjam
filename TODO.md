@@ -1,0 +1,5 @@
+- [x] Remove the "Ingat saya" checkbox from the login form
+- [x] Remove the Quick Actions buttons (Bantuan and Cek Status)
+- [x] Remove the Help Modal
+- [x] Remove the Status Check Modal
+- [x] Remove statusForm related JavaScript
